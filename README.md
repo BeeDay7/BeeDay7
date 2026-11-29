@@ -1,4 +1,6 @@
-## Abidemi Kuburat Adedeji
+<p align="center">
+  <img src="images/profile-banner.svg" width="100%" alt="Abidemi Kuburat Adedeji: AI security and cyber-deception researcher, PhD candidate in Cybersecurity and AI at the University of Ngaoundéré">
+</p>
 
 **AI Security Researcher · Application Security Engineer · PhD Candidate in Cybersecurity & AI**
 
