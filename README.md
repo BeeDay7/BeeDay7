@@ -6,7 +6,7 @@ I work where security and machine learning meet: testing whether AI systems hold
 
 - Doctoral research on AI-driven cyber threats and cyber deception for autonomous systems, funded by the U.S. Army DEVCOM Army Research Laboratory (University of Ngaoundéré)
 - 14 years teaching networking, cybersecurity and software engineering; Senior Lecturer and Cisco Networking Academy lead
-- Co-founder and lead engineer of a production web platform: payments, authentication, CI security checks
+- Co-founder and lead engineer of [ConnectHub](https://connecthub.love), a live social platform on web and Android
 
 Based in Nigeria (UTC+1) · Open to remote roles · English, French, Yoruba, Hausa
 
@@ -25,23 +25,28 @@ Based in Nigeria (UTC+1) · Open to remote roles · English, French, Yoruba, Hau
 
 ### Selected work
 
+#### [qa-automation-portfolio](https://github.com/BeeDay7/qa-automation-portfolio)
+58 automated UI, API-contract and security tests for three FastAPI applications, in Robot Framework with GitHub Actions. A code review of the apps found a **stored cross-site scripting flaw**, now fixed and covered by a regression test, and 20 security tests are mapped to OWASP ASVS. CI adds a dependency audit (`pip-audit`) and an OWASP ZAP baseline scan.
+
 #### [secure-code-review-cases](https://github.com/BeeDay7/secure-code-review-cases)
 Fourteen secure-code-review cases in Python and JavaScript (SQL injection, SSRF, IDOR, deserialisation, prototype pollution, XSS and more). Each case pairs vulnerable and fixed code with its CWE and OWASP category, and 39 automated tests run in GitHub Actions.
 
-#### [qa-automation-portfolio](https://github.com/BeeDay7/qa-automation-portfolio)
-A test-automation suite for a FastAPI application: UI tests (Selenium), API contract tests against the OpenAPI schema, and security-control tests, organised in Robot Framework and run in one CI pipeline, with design and limitations documented.
-
-#### [OIBSIP: cybersecurity internship](https://github.com/BeeDay7/OIBSIP)
-Network reconnaissance with Nmap, a network-threats report and a social-engineering assessment report.
+#### [paysim-fraud-artifact](https://github.com/BeeDay7/paysim-fraud-artifact)
+A leakage-audited, multi-seed benchmark showing why fraud detectors score near-perfectly on PaySim, a widely used mobile-money dataset: the simulator leaves a deterministic fraud signature. With amount and type alone a model reaches PR-AUC 0.31; adding balance features takes it to 0.99996, with no label leakage involved.
 
 #### [focuskpi-enterprise-ai-agent](https://github.com/BeeDay7/focuskpi-enterprise-ai-agent)
-A FastAPI agent that routes natural-language requests to controlled tools (SQL analytics and a churn-prediction model), with tests and interactive API documentation.
+An LLM agent with controlled tool use: four allowlisted tools (SQL analytics, churn prediction, document retrieval), an authorization check bound to the authenticated identity rather than the request, and audit logging. 30 tests include identity-spoofing and confused-deputy cases.
 
 #### [ids-demo-ml](https://github.com/BeeDay7/ids-demo-ml)
-An intrusion-detection simulator with machine-learning detectors.
+Rule-based and machine-learning intrusion detectors on easy and stealthy synthetic cyber-physical traffic, evaluated with PR-AUC and recall at a fixed false-alarm rate to show how ROC-AUC flatters rare-event detection.
 
-#### [upskillcampus](https://github.com/BeeDay7/upskillcampus)
-A Core Java banking information system built during an internship.
+#### [ConnectHub](https://connecthub.love)
+<img src="images/connecthub.png" alt="ConnectHub home page" width="640">
+
+A live dating and social platform on web and Android, which I co-founded and lead engineering for: real-time messaging and video calls, identity verification, subscriptions and payments, with password hashing, input validation and GDPR data export and deletion.
+
+#### [OIBSIP: cybersecurity internship](https://github.com/BeeDay7/OIBSIP)
+Nmap scanning (including diagnosing a Windows scan that returned no data), a network-threats report and a social-engineering assessment.
 
 ---
 
@@ -50,6 +55,7 @@ A Core Java banking information system built during an internship.
 - *Optimal Deception Resource Allocation for Autonomous Cyber-Physical Systems: A Stackelberg Game with Strategic Signaling*. Under review, **Computers & Security**.
 - *GADA-N: A Multi-Layer Deception Architecture for Military Cyber-Physical Mission Networks*. Major revision, **IEEE Transactions on Network and Service Management**.
 - *Towards an Ethical AI Curriculum: A Pan-African, Culturally Contextualized Framework*. [arXiv:2604.27708](https://arxiv.org/abs/2604.27708)
+- *Near-Perfect Fraud Detection Is a Benchmark Artifact: A Responsible Evaluation on PaySim Mobile-Money Data*. Manuscript; reproducibility artifact: [paysim-fraud-artifact](https://github.com/BeeDay7/paysim-fraud-artifact).
 
 Research code is released after sponsor approval.
 
